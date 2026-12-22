@@ -128,6 +128,17 @@ To update production: commit `data/cours_data_2026.json` (and the identical `cou
 - Reranker scores are unbounded (can be negative)
 - UI converts to percentage using sigmoid: `1 / (1 + exp(-(score + 6)))`
 
+## Known issues
+
+- **Scraper truncates section names that wrap onto two lines.** On edu.epfl.ch the accordion
+  title is sometimes `Management<br><span>technologie et entrepreneuriat 2026-2027 Master semestre 2</span>`.
+  `scraper_content.py:54` computes `section_name = full_text.replace(span_text, "")`, which drops
+  everything inside the `<span>`, so the Master "Management, technologie et entrepreneuriat" (MTE)
+  is stored as **"Management"** (299 courses). Workaround: `SECTION_LANGUAGE_MAPPING` in
+  `core/utils.py` maps MTE to `'Management'`. **If the scraper is fixed, fix that mapping too**
+  (and re-index), otherwise MTE returns no courses. Other wrapped plan names may be truncated
+  the same way (not audited).
+
 ## File Organization
 
 ```

@@ -55,7 +55,10 @@ SECTION_LANGUAGE_MAPPING = {
     'Mathematical Engineering': 'Ingénierie mathématique',
     'Physics Engineering': 'Ingénierie physique',
     'Sustainable Management and Technology': 'Management durable et technologie',
-    'Management, Technology and Entrepreneurship': 'Management, technologie et entrepreneuriat',
+    # "Management" is the name truncated by the scraper (scraper_content.py:54): the page
+    # splits it as "Management<br><span>technologie et entrepreneuriat ...</span>".
+    # If the scraper is fixed, this mapping must be fixed too.
+    'Management, Technology and Entrepreneurship': 'Management',
     'Mathematics - master': 'Mathématiques - master',
     'Micro- and Nanotechnologies for Integrated Systems': 'Micro- and Nanotechnologies for Integrated Systems',
     'Neuro-X': 'Neuro-X',
