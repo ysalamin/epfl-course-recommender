@@ -13,18 +13,31 @@ EPFL Course Recommender is a Streamlit application that helps EPFL students find
 1. **URL Collection** (`scraper/scraper_urls.py`)
    - Scrapes study plan pages to extract course URLs
    - Filters for coursebook links containing 'fr'
-   - Outputs: `data/urls_cours.txt`
+   - Outputs: `data/urls_cours_2026.txt`
 
 2. **Content Extraction** (`scraper/scraper_content.py`)
    - Fetches detailed course information from each URL
    - Extracts: title, content, study plan metadata (level, section, mandatory/optional)
-   - Outputs: `data/cours_data_final.json`
+   - Outputs: `data/cours_data_2026.json` (failures logged in `data/failed_urls_2026.txt`)
 
-3. **Indexing** (`backend/indexer.py`)
-   - Generates embeddings using `paraphrase-multilingual-MiniLM-L12-v2`
-   - Stores in ChromaDB at `./epfl_cours_db`
+3. **Indexing** (`core/indexer.py`)
+   - Reads `data/cours_data_2026.json` (`INPUT_FILE`, `core/indexer.py:11`)
+   - Generates embeddings using `all-MiniLM-L6-v2` (same model as `core/database.py`)
+   - Stores in ChromaDB at `<repo root>/epfl_cours_db`
    - Collection name: `cours_epfl`
    - Batch processing: 50 courses at a time
+
+### Production deployment (Railway)
+
+- Railway **Build Command**: `pip install -r requirements.txt && python -m core.indexer`
+  (set in the Railway dashboard, not in the repo). The prod DB is therefore rebuilt at
+  every build from **`data/cours_data_2026.json`** — this is the file that must be committed
+  to update the site.
+- `data/cours_data_final.json` is only a fallback: `core/database.py` reads it
+  (`DATA_FILE`) when `epfl_cours_db/` does not exist at app start. Keep it **identical**
+  to `cours_data_2026.json` (copy it after every rescrape).
+- `epfl_cours_db/` is gitignored; it is never deployed through git.
+- Start command (`Procfile`): `streamlit run streamlit_app.py`.
 
 ### Search Architecture (`app.py`)
 
@@ -81,17 +94,19 @@ streamlit run app.py
 
 ### Rebuilding the database
 
-1. Update BASE_URL in `scraper/scraper_urls.py` to target a specific study plan
+1. `scraper/scraper_urls.py` crawls from `START_URL` (https://edu.epfl.ch/) and discovers all study plans automatically
 2. Run the pipeline:
 ```bash
 cd scraper
-python scraper_urls.py  # Generates urls_cours.txt
-python scraper_content.py  # Generates cours_data_final.json
-cd ../backend
-python indexer.py  # Rebuilds ChromaDB
+python scraper_urls.py     # Generates data/urls_cours_2026.txt
+python scraper_content.py  # Generates data/cours_data_2026.json
+cd ..
+cp data/cours_data_2026.json data/cours_data_final.json  # keep the fallback identical
+python -m core.indexer     # Rebuilds ChromaDB locally (same command as Railway's build)
 ```
 
-Note: `backend/indexer.py` paths are relative (`../data/`, `../epfl_cours_db/`), so run from the `backend/` directory.
+Note: `core/indexer.py` resolves its paths from `__file__`, so it works from any cwd.
+To update production: commit `data/cours_data_2026.json` (and the identical `cours_data_final.json`) and push.
 
 ## Important Implementation Details
 
@@ -118,21 +133,22 @@ Note: `backend/indexer.py` paths are relative (`../data/`, `../epfl_cours_db/`),
 ```
 .
 ├── app.py                    # Main Streamlit application
-├── backend/
-│   └── indexer.py           # ChromaDB indexing script
+├── core/
+│   ├── indexer.py           # ChromaDB indexing (Railway build step)
+│   └── database.py          # Runtime DB loading + fallback init
 ├── scraper/
 │   ├── scraper_urls.py      # URL collection
-│   ├── scraper_content.py   # Content extraction
-│   └── check_data.py        # (utility)
+│   └── scraper_content.py   # Content extraction
 ├── data/
-│   ├── urls_cours.txt       # Collected course URLs
-│   └── cours_data_final.json # Scraped course data
+│   ├── urls_cours_2026.txt   # Collected course URLs
+│   ├── cours_data_2026.json  # Scraped course data (SOURCE for Railway build)
+│   └── cours_data_final.json # Fallback copy, keep identical
 └── epfl_cours_db/           # ChromaDB storage (gitignored)
 ```
 
 ## Models Used
 
-- **Embedder**: `paraphrase-multilingual-MiniLM-L12-v2` (multilingual semantic search)
+- **Embedder**: `all-MiniLM-L6-v2` (`core/indexer.py:42`, `core/database.py:70`; must stay identical in both)
 - **Reranker**: `cross-encoder/ms-marco-MiniLM-L-6-v2` (cross-encoder for ranking)
 - **BM25**: `rank_bm25.BM25Okapi` (keyword-based retrieval)
 

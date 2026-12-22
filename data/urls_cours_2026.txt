@@ -11,9 +11,12 @@ https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/installations-
 https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/integration-et-strategies-climatiques-AR-242
 https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/introduction-to-computational-architecture-AR-327
 https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/l-architecture-a-l-ere-de-l-acceleration-AR-363
+https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/l-habitat-collectif-immeubles-pieces-elements-AR-265
 https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/systemes-constructifs-et-adaptation-climatique-AR-341
+https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/theorie-de-l-urbanisme-AR-362-A
 https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/theorie-de-l-urbanisme-AR-362-B
 https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/theorie-et-critique-du-projet-ba3-blanc-a-AR-201-AA
+https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/theorie-et-critique-du-projet-ba3-frohlich-m-a-AR-201-AG
 https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/theorie-et-critique-du-projet-ba3-peris-et-toral-AR-201-BC
 https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/theorie-et-critique-du-projet-ba3-rey-AR-201-G
 https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/theorie-et-critique-du-projet-ba3-taillieu-AR-201-M
@@ -36,6 +39,7 @@ https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/theorie-et-cri
 https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/theorie-et-critique-du-projet-ba5-maciver-ek-et-chevroulet-AR-301-BJ
 https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/theorie-et-critique-du-projet-ba5-malterre-barthes-AR-301-AH
 https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/theorie-et-critique-du-projet-ba5-parabase-AR-301-BI
+https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/theorie-et-critique-du-projet-ba5-weyell-zipse-AR-301-BH
 https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/theorie-et-critique-du-projet-ba6-cierto-AR-302-BD
 https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/theorie-et-critique-du-projet-ba6-delhay-AR-302-AD
 https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/theorie-et-critique-du-projet-ba6-devaux-AR-302-AR
@@ -44,6 +48,7 @@ https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/theorie-et-cri
 https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/theorie-et-critique-du-projet-ba6-huang-AR-302-K
 https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/theorie-et-critique-du-projet-ba6-lapierre-AR-302-N
 https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/theorie-et-critique-du-projet-ba6-malterre-barthes-AR-302-AH
+https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/theorie-et-critique-du-projet-ba6-weyell-zipse-AR-302-BH
 https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/theorie-et-techniques-de-la-figuration-architecturale-AR-212
 https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/transformation-et-renovation-energetique-AR-340
 https://edu.epfl.ch/studyplan/fr/bachelor/architecture/coursebook/under-construction-AR-347
@@ -110,7 +115,7 @@ https://edu.epfl.ch/studyplan/fr/bachelor/genie-chimique/coursebook/numerical-me
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-chimique/coursebook/polymer-science-MSE-362
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-chimique/coursebook/proprietes-fonctionnelles-des-materiaux-MSE-210
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-chimique/coursebook/structural-analysis-CH-314
-https://edu.epfl.ch/studyplan/fr/bachelor/genie-chimique/coursebook/unit-operation-and-process-technology-CH-334
+https://edu.epfl.ch/studyplan/fr/bachelor/genie-chimique/coursebook/unit-operation-and-process-technology-CHE-334
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-civil/coursebook/analyse-numerique-MATH-251-A
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-civil/coursebook/analysis-iii-MATH-203-B
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-civil/coursebook/analysis-iv-MATH-207-D
@@ -146,9 +151,11 @@ https://edu.epfl.ch/studyplan/fr/bachelor/genie-civil/coursebook/urban-public-tr
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-civil/coursebook/urban-thermodynamics-CIVIL-309
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-electrique-et-electronique/coursebook/analog-ic-design-EE-320
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-electrique-et-electronique/coursebook/analyse-iv-pour-el-gm-mx-MATH-207-C
+https://edu.epfl.ch/studyplan/fr/bachelor/genie-electrique-et-electronique/coursebook/analyse-matricielle-pour-ingenieurs-EE-212
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-electrique-et-electronique/coursebook/analysis-iii-MATH-202-C
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-electrique-et-electronique/coursebook/apprentissage-et-intelligence-artificielle-EE-311
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-electrique-et-electronique/coursebook/control-systems-tp-ME-321
+https://edu.epfl.ch/studyplan/fr/bachelor/genie-electrique-et-electronique/coursebook/conversion-d-energie-EE-360
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-electrique-et-electronique/coursebook/data-science-pour-ingenieurs-avec-python-ENG-209
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-electrique-et-electronique/coursebook/digital-ic-design-EE-330
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-electrique-et-electronique/coursebook/digital-systems-design-EE-334
@@ -179,6 +186,7 @@ https://edu.epfl.ch/studyplan/fr/bachelor/genie-electrique-et-electronique/cours
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-electrique-et-electronique/coursebook/tp-en-technologies-de-l-information-EE-390-C
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-electrique-et-electronique/coursebook/traitement-des-signaux-EE-350
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-mecanique/coursebook/analyse-iv-pour-el-gm-mx-MATH-207-C
+https://edu.epfl.ch/studyplan/fr/bachelor/genie-mecanique/coursebook/analyse-matricielle-pour-ingenieurs-EE-212
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-mecanique/coursebook/analysis-iii-MATH-202-C
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-mecanique/coursebook/commande-numerique-des-systemes-dynamiques-ME-324
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-mecanique/coursebook/comportement-mecanique-des-materiaux-MSE-234
@@ -188,6 +196,7 @@ https://edu.epfl.ch/studyplan/fr/bachelor/genie-mecanique/coursebook/dynamical-s
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-mecanique/coursebook/dynamique-des-systemes-mecaniques-ME-311
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-mecanique/coursebook/electronique-EE-280
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-mecanique/coursebook/elements-de-statistiques-pour-les-data-sciences-EE-209
+https://edu.epfl.ch/studyplan/fr/bachelor/genie-mecanique/coursebook/fluid-mechanics-i-incompressible-ME-281
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-mecanique/coursebook/foundations-of-artificial-intelligence-ME-390
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-mecanique/coursebook/general-physics-electromagnetism-PHYS-201-B
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-mecanique/coursebook/heat-and-mass-transfer-ME-341
@@ -207,6 +216,7 @@ https://edu.epfl.ch/studyplan/fr/bachelor/genie-mecanique/coursebook/modelisatio
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-mecanique/coursebook/numerical-analysis-MATH-251-E
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-mecanique/coursebook/physique-generale-quantique-PHYS-207-C
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-mecanique/coursebook/probabilites-et-statistique-MATH-234-D
+https://edu.epfl.ch/studyplan/fr/bachelor/genie-mecanique/coursebook/product-development-and-engineering-design-ME-320
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-mecanique/coursebook/programmation-pour-ingenieur-ME-213
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-mecanique/coursebook/projet-d-ingenierie-simultanee-ME-314
 https://edu.epfl.ch/studyplan/fr/bachelor/genie-mecanique/coursebook/solid-mechanics-iii-ME-331
@@ -301,6 +311,7 @@ https://edu.epfl.ch/studyplan/fr/bachelor/mathematiques/coursebook/algebre-iii-a
 https://edu.epfl.ch/studyplan/fr/bachelor/mathematiques/coursebook/algorithms-i-CS-250
 https://edu.epfl.ch/studyplan/fr/bachelor/mathematiques/coursebook/analyse-fonctionnelle-i-MATH-302
 https://edu.epfl.ch/studyplan/fr/bachelor/mathematiques/coursebook/analyse-iii-lebesgue-fourier-champs-vectoriels-MATH-208
+https://edu.epfl.ch/studyplan/fr/bachelor/mathematiques/coursebook/analysis-iv-complex-analysis-MATH-204
 https://edu.epfl.ch/studyplan/fr/bachelor/mathematiques/coursebook/bayesian-statistics-MATH-339
 https://edu.epfl.ch/studyplan/fr/bachelor/mathematiques/coursebook/continuous-optimization-MATH-329
 https://edu.epfl.ch/studyplan/fr/bachelor/mathematiques/coursebook/differential-geometry-ii-smooth-manifolds-MATH-322
@@ -342,10 +353,12 @@ https://edu.epfl.ch/studyplan/fr/bachelor/microtechnique/coursebook/actionneurs-
 https://edu.epfl.ch/studyplan/fr/bachelor/microtechnique/coursebook/advanced-microfabrication-practicals-MICRO-373
 https://edu.epfl.ch/studyplan/fr/bachelor/microtechnique/coursebook/analyse-iii-pour-sv-mt-MATH-203-A
 https://edu.epfl.ch/studyplan/fr/bachelor/microtechnique/coursebook/analyse-iv-pour-sv-mt-MATH-207-A
+https://edu.epfl.ch/studyplan/fr/bachelor/microtechnique/coursebook/analyse-matricielle-pour-ingenieurs-EE-212
 https://edu.epfl.ch/studyplan/fr/bachelor/microtechnique/coursebook/analyse-numerique-et-optimisation-MATH-212
 https://edu.epfl.ch/studyplan/fr/bachelor/microtechnique/coursebook/architecture-software-MICRO-371
 https://edu.epfl.ch/studyplan/fr/bachelor/microtechnique/coursebook/automatique-et-commande-numerique-ME-326
 https://edu.epfl.ch/studyplan/fr/bachelor/microtechnique/coursebook/capteurs-MICRO-330
+https://edu.epfl.ch/studyplan/fr/bachelor/microtechnique/coursebook/circuits-et-systemes-electroniques-EE-336
 https://edu.epfl.ch/studyplan/fr/bachelor/microtechnique/coursebook/conception-de-mecanismes-i-MICRO-200
 https://edu.epfl.ch/studyplan/fr/bachelor/microtechnique/coursebook/conception-de-mecanismes-ii-MICRO-201
 https://edu.epfl.ch/studyplan/fr/bachelor/microtechnique/coursebook/electronique-i-EE-202
@@ -391,7 +404,6 @@ https://edu.epfl.ch/studyplan/fr/bachelor/physique/coursebook/methodes-mathemati
 https://edu.epfl.ch/studyplan/fr/bachelor/physique/coursebook/optique-et-photonique-PHYS-340
 https://edu.epfl.ch/studyplan/fr/bachelor/physique/coursebook/particles-and-fundamental-interactions-PHYS-311
 https://edu.epfl.ch/studyplan/fr/bachelor/physique/coursebook/physics-iii-PHYS-200
-https://edu.epfl.ch/studyplan/fr/bachelor/physique/coursebook/physique-du-solide-PHYS-337
 https://edu.epfl.ch/studyplan/fr/bachelor/physique/coursebook/physique-iv-PHYS-206
 https://edu.epfl.ch/studyplan/fr/bachelor/physique/coursebook/physique-nucleaire-PHYS-342
 https://edu.epfl.ch/studyplan/fr/bachelor/physique/coursebook/physique-numerique-pour-sph-PHYS-210
@@ -399,6 +411,7 @@ https://edu.epfl.ch/studyplan/fr/bachelor/physique/coursebook/physique-statistiq
 https://edu.epfl.ch/studyplan/fr/bachelor/physique/coursebook/probabilites-et-statistique-MATH-233
 https://edu.epfl.ch/studyplan/fr/bachelor/physique/coursebook/quantum-mechanics-i-PHYS-207
 https://edu.epfl.ch/studyplan/fr/bachelor/physique/coursebook/quantum-physics-ii-PHYS-314
+https://edu.epfl.ch/studyplan/fr/bachelor/physique/coursebook/solid-state-physics-PHYS-337
 https://edu.epfl.ch/studyplan/fr/bachelor/physique/coursebook/systemes-complexes-PHYS-343
 https://edu.epfl.ch/studyplan/fr/bachelor/programme-sciences-humaines-et-sociales/coursebook/afrique-contemporaine-HUM-261
 https://edu.epfl.ch/studyplan/fr/bachelor/programme-sciences-humaines-et-sociales/coursebook/alimentation-durable-a-production-sante-societe-HUM-120-A
@@ -474,9 +487,9 @@ https://edu.epfl.ch/studyplan/fr/bachelor/programme-sciences-humaines-et-sociale
 https://edu.epfl.ch/studyplan/fr/bachelor/programme-sciences-humaines-et-sociales/coursebook/medias-communication-et-culture-HUM-204
 https://edu.epfl.ch/studyplan/fr/bachelor/programme-sciences-humaines-et-sociales/coursebook/medias-et-societe-HUM-337
 https://edu.epfl.ch/studyplan/fr/bachelor/programme-sciences-humaines-et-sociales/coursebook/mediterranee-antique-amour-guerre-et-mort-HUM-314
+https://edu.epfl.ch/studyplan/fr/bachelor/programme-sciences-humaines-et-sociales/coursebook/mediterranee-antique-des-oeuvres-vivantes-HUM-339
 https://edu.epfl.ch/studyplan/fr/bachelor/programme-sciences-humaines-et-sociales/coursebook/mediterranee-antique-dieux-heros-et-monstres-HUM-237
 https://edu.epfl.ch/studyplan/fr/bachelor/programme-sciences-humaines-et-sociales/coursebook/mediterranee-antique-le-passe-au-present-HUM-294
-https://edu.epfl.ch/studyplan/fr/bachelor/programme-sciences-humaines-et-sociales/coursebook/mediterranee-antique-reactualiser-les-mythes-HUM-339
 https://edu.epfl.ch/studyplan/fr/bachelor/programme-sciences-humaines-et-sociales/coursebook/musical-theory-and-creativity-HUM-274
 https://edu.epfl.ch/studyplan/fr/bachelor/programme-sciences-humaines-et-sociales/coursebook/musicologie-et-esthetique-HUM-217
 https://edu.epfl.ch/studyplan/fr/bachelor/programme-sciences-humaines-et-sociales/coursebook/musicologie-et-histoire-de-la-musique-HUM-242
@@ -506,10 +519,8 @@ https://edu.epfl.ch/studyplan/fr/bachelor/programme-sciences-humaines-et-sociale
 https://edu.epfl.ch/studyplan/fr/bachelor/programme-sciences-humaines-et-sociales/coursebook/transports-et-energie-approches-historiques-HUM-330
 https://edu.epfl.ch/studyplan/fr/bachelor/programme-sciences-humaines-et-sociales/coursebook/travail-et-organisations-collectif-de-travail-HUM-220
 https://edu.epfl.ch/studyplan/fr/bachelor/programme-sciences-humaines-et-sociales/coursebook/utopies-et-dystopies-environnementales-HUM-296
-https://edu.epfl.ch/studyplan/fr/bachelor/projeter-ensemble-enac/coursebook/adventure-on-planet-b-PENS-231
 https://edu.epfl.ch/studyplan/fr/bachelor/projeter-ensemble-enac/coursebook/border-forensics-PENS-318
 https://edu.epfl.ch/studyplan/fr/bachelor/projeter-ensemble-enac/coursebook/chantier-urbain-perception-gouvernance-usages-PENS-216
-https://edu.epfl.ch/studyplan/fr/bachelor/projeter-ensemble-enac/coursebook/cognitive-landscapes-PENS-326
 https://edu.epfl.ch/studyplan/fr/bachelor/projeter-ensemble-enac/coursebook/dialogues-urbains-durabilite-et-mediation-PENS-233
 https://edu.epfl.ch/studyplan/fr/bachelor/projeter-ensemble-enac/coursebook/drag-ue-performativite-et-environnement-construit-PENS-317
 https://edu.epfl.ch/studyplan/fr/bachelor/projeter-ensemble-enac/coursebook/floating-offshore-renewables-PENS-229
@@ -521,6 +532,7 @@ https://edu.epfl.ch/studyplan/fr/bachelor/projeter-ensemble-enac/coursebook/la-g
 https://edu.epfl.ch/studyplan/fr/bachelor/projeter-ensemble-enac/coursebook/la-lumiere-vecteur-de-projet-PENS-300
 https://edu.epfl.ch/studyplan/fr/bachelor/projeter-ensemble-enac/coursebook/la-maitrise-du-sol-en-droit-suisse-PENS-200
 https://edu.epfl.ch/studyplan/fr/bachelor/projeter-ensemble-enac/coursebook/making-structural-logic-PENS-201
+https://edu.epfl.ch/studyplan/fr/bachelor/projeter-ensemble-enac/coursebook/masonry-constructions-past-present-and-future-PENS-232
 https://edu.epfl.ch/studyplan/fr/bachelor/projeter-ensemble-enac/coursebook/navigating-exhausted-landscapes-PENS-321
 https://edu.epfl.ch/studyplan/fr/bachelor/projeter-ensemble-enac/coursebook/nuit-a-lausanne-PENS-227
 https://edu.epfl.ch/studyplan/fr/bachelor/projeter-ensemble-enac/coursebook/planification-urbaine-dans-le-sud-PENS-307
@@ -529,13 +541,13 @@ https://edu.epfl.ch/studyplan/fr/bachelor/projeter-ensemble-enac/coursebook/rhon
 https://edu.epfl.ch/studyplan/fr/bachelor/projeter-ensemble-enac/coursebook/saxa-loquuntur-culture-of-construction-PENS-240
 https://edu.epfl.ch/studyplan/fr/bachelor/projeter-ensemble-enac/coursebook/seconde-main-constructive-PENS-212
 https://edu.epfl.ch/studyplan/fr/bachelor/projeter-ensemble-enac/coursebook/skil-student-kreativity-and-innovation-laboratory-PENS-315
-https://edu.epfl.ch/studyplan/fr/bachelor/projeter-ensemble-enac/coursebook/stone-masonry-past-present-and-future-PENS-232
 https://edu.epfl.ch/studyplan/fr/bachelor/projeter-ensemble-enac/coursebook/terra-epidermis-PENS-211
 https://edu.epfl.ch/studyplan/fr/bachelor/projeter-ensemble-enac/coursebook/the-land-of-a-thousand-dances-PENS-222
 https://edu.epfl.ch/studyplan/fr/bachelor/projeter-ensemble-enac/coursebook/trc-lc3-research-platform-fribourg-PENS-308
 https://edu.epfl.ch/studyplan/fr/bachelor/projeter-ensemble-enac/coursebook/urban-voids-mind-the-gap!-PENS-322
 https://edu.epfl.ch/studyplan/fr/bachelor/science-et-genie-des-materiaux/coursebook/analyse-iv-pour-el-gm-mx-MATH-207-C
 https://edu.epfl.ch/studyplan/fr/bachelor/science-et-genie-des-materiaux/coursebook/analysis-iii-MATH-202-C
+https://edu.epfl.ch/studyplan/fr/bachelor/science-et-genie-des-materiaux/coursebook/biology-for-engineers-MSE-212
 https://edu.epfl.ch/studyplan/fr/bachelor/science-et-genie-des-materiaux/coursebook/ceramic-and-colloidal-processing-MSE-326
 https://edu.epfl.ch/studyplan/fr/bachelor/science-et-genie-des-materiaux/coursebook/composites-polymeres-tp-MSE-340
 https://edu.epfl.ch/studyplan/fr/bachelor/science-et-genie-des-materiaux/coursebook/corrosion-et-protection-des-metaux-tp-MSE-311
@@ -687,8 +699,11 @@ https://edu.epfl.ch/studyplan/fr/ecole_doctorale/approches-moleculaires-du-vivan
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/approches-moleculaires-du-vivant/coursebook/training-rotation-edms-BIO-699-M
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/architecture-et-sciences-de-la-ville/coursebook/against-data-decolonizing-research-AR-693
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/architecture-et-sciences-de-la-ville/coursebook/capitalizing-on-uncertainty-AR-809
+https://edu.epfl.ch/studyplan/fr/ecole_doctorale/architecture-et-sciences-de-la-ville/coursebook/collective-figurations-of-baukultur-AR-698
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/architecture-et-sciences-de-la-ville/coursebook/edar-thesis-writing-workshop-AR-616
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/architecture-et-sciences-de-la-ville/coursebook/horizontality-and-its-project-AR-696
+https://edu.epfl.ch/studyplan/fr/ecole_doctorale/architecture-et-sciences-de-la-ville/coursebook/infrastructural-worlds-AR-600
+https://edu.epfl.ch/studyplan/fr/ecole_doctorale/architecture-et-sciences-de-la-ville/coursebook/making-the-world-discrete-workshop-on-methods-ii-AR-699
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/architecture-et-sciences-de-la-ville/coursebook/memory-matters-AR-695
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/architecture-et-sciences-de-la-ville/coursebook/theory-and-method-in-the-study-of-architecture-art-and-the-city-AR-697
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/biologie-computationnelle-et-quantitative/coursebook/advanced-microscopy-for-life-science-BIO-659
@@ -789,7 +804,6 @@ https://edu.epfl.ch/studyplan/fr/ecole_doctorale/chimie-et-genie-chimique/course
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/chimie-et-genie-chimique/coursebook/mass-spectrometry-principles-and-applications-CH-728
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/chimie-et-genie-chimique/coursebook/medicinal-chemistry-concepts-and-case-studies-from-the-pharmaceutical-industry-CH-604
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/chimie-et-genie-chimique/coursebook/modern-organic-chemistry-highlights-in-the-field-CH-640
-https://edu.epfl.ch/studyplan/fr/ecole_doctorale/chimie-et-genie-chimique/coursebook/modern-organic-chemistry-success-stories-CH-642
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/chimie-et-genie-chimique/coursebook/modern-organic-chemistry-trends-in-the-field-CH-641
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/chimie-et-genie-chimique/coursebook/molecular-quantum-dynamics-CH-453
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/chimie-et-genie-chimique/coursebook/nanofluidics-CH-461
@@ -798,8 +812,6 @@ https://edu.epfl.ch/studyplan/fr/ecole_doctorale/chimie-et-genie-chimique/course
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/chimie-et-genie-chimique/coursebook/physical-chemistry-seminar-2-highlights-CH-644
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/chimie-et-genie-chimique/coursebook/physical-chemistry-seminar-3-frontiers-CH-645
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/chimie-et-genie-chimique/coursebook/principles-and-applications-of-x-ray-diffraction-CH-632
-https://edu.epfl.ch/studyplan/fr/ecole_doctorale/chimie-et-genie-chimique/coursebook/scientific-writing-edch-1-fall-ENG-613-1
-https://edu.epfl.ch/studyplan/fr/ecole_doctorale/chimie-et-genie-chimique/coursebook/scientific-writing-edch-2-spring-ENG-613-2
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/chimie-et-genie-chimique/coursebook/statistical-methods-in-atomistic-computer-simulations-MSE-639
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/chimie-et-genie-chimique/coursebook/structure-and-reactivity-CH-432
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/chimie-et-genie-chimique/coursebook/sustainable-chemistry-and-engineering-in-industry-CH-407
@@ -814,6 +826,7 @@ https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/advanced
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/advanced-photonics-MICRO-725
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/advanced-topics-in-micro-and-nanomanufacturing-top-down-meets-bottom-up-MICRO-724
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/against-data-decolonizing-research-AR-693
+https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/an-introduction-to-large-deviations-with-applications-in-statistical-physics-MATH-709
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/asset-pricing-FIN-701
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/automated-analytical-and-synthetic-chemistry-1-CHE-602
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/axiomatic-quantum-field-theory-PHYS-757
@@ -822,6 +835,7 @@ https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/basic-an
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/basic-and-advanced-nmr-level-2-epfl-CH-703
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/basic-principles-of-drug-action-at-the-cardiovascular-system-CH-602
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/basic-principles-of-drug-action-at-the-nervous-system-CH-603
+https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/beyond-cmos-devices-and-advanced-computing-architectures-MICRO-727
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/big-data-and-machine-learning-for-financial-economics-FIN-622
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/bioinformatic-analysis-of-rna-sequencing-fall-BIO-693-A
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/bioinformatic-analysis-of-rna-sequencing-spring-BIO-693-B
@@ -832,6 +846,7 @@ https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/ccmx-adv
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/ccmx-tribology-and-surfaces-interactions-MSE-667
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/chemical-probes-for-imaging-in-biology-CH-634
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/cibm-translational-mr-neuroimaging-spectroscopy-PHYS-770
+https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/collective-figurations-of-baukultur-AR-698
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/communication-for-research-engineers-CIVIL-607
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/communication-in-science-and-technology-ENG-616
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/control-and-operation-of-tokamaks-PHYS-748
@@ -855,12 +870,16 @@ https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/empirica
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/empirical-corporate-finance-FIN-703
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/energy-autonomous-wireless-smart-systems-MICRO-617
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/ethical-integrity-in-the-sciences-ENG-653
+https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/evolutionary-computation-methods-and-algorithms-ENG-705
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/financial-econometrics-ii-FIN-618
+https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/fracture-mechanics-and-fatigue-of-structures-CIVIL-612
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/frederic-joliot-otto-hahn-summer-school-on-nuclear-reactors-physics-fuels-and-systems-PHYS-600
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/from-data-to-paper-science-communication-to-peers-BIO-707
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/from-lab-to-market-key-steps-MGT-645
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/frontiers-in-sustainable-chemical-synthesis-CH-629
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/fundamentals-of-image-analysis-EE-805
+https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/geometric-and-topological-combinatorics-MATH-708
+https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/global-stress-resilience-meeting-BIO-635
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/hands-on-bioinformatics-for-microbial-meta-omics-ENV-621
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/hands-on-with-research-data-management-in-chemistry-CHE-601
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/horizontality-and-its-project-AR-696
@@ -868,6 +887,7 @@ https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/hot-topi
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/inference-for-large-scale-time-series-with-application-to-sensor-fusion-CIVIL-606
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/information-literacy-for-chemists-ENG-619
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/information-theory-optimal-transport-MATH-676
+https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/infrastructural-worlds-AR-600
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/integrated-nonlinear-photonics-PHYS-700
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/introduction-to-wave-scattering-EE-737
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/jdpls-summer-school-LEARN-701
@@ -878,6 +898,7 @@ https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/lectures
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/limestone-calcined-clay-cement-characterisation-methods-MSE-660-A
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/limestone-calcined-clay-cement-characterisation-methods-spring-MSE-660-B
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/lnm-workshop-2023-MSE-672
+https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/making-the-world-discrete-workshop-on-methods-ii-AR-699
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/mass-spectrometry-principles-and-applications-CH-728
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/mathematical-models-in-supply-chain-management-MGT-602
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/mechanical-fabrication-for-physicists-PHYS-651
@@ -894,7 +915,7 @@ https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/mooc-mic
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/motion-design-for-science-ENG-640
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/multidisciplinary-nps-characterization-MSE-676
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/nanofabrication-with-focused-electron-and-ion-beams-MSE-619
-https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/nanoscale-mosfets-and-beyond-cmos-devices-MICRO-611
+https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/neuroscience-neurotechnology-and-neuro-ai-BIO-644
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/non-destructive-methods-for-industry-and-research-MSE-668
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/non-equilibrium-statistical-mechanics-simulations-PHYS-729
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/nonlinear-optics-in-waveguides-PHYS-648
@@ -941,8 +962,6 @@ https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/scaling-
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/scanning-and-analytical-transmission-electron-microscopy-MSE-735
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/scanning-electron-microscopy-techniques-a-MSE-636-A
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/scanning-electron-microscopy-techniques-b-MSE-636-B
-https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/scientific-writing-edch-1-fall-ENG-613-1
-https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/scientific-writing-edch-2-spring-ENG-613-2
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/scientific-writing-for-biomedical-articles-fall-BIO-686-A
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/scientific-writing-for-biomedical-articles-spring-BIO-686-B
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/selected-topics-in-advanced-manufacturing-MICRO-631
@@ -953,8 +972,10 @@ https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/snow-sci
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/soft-microsystems-processing-and-devices-MICRO-618
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/statistical-methods-in-atomistic-computer-simulations-MSE-639
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/statistical-physics-for-optimization-learning-PHYS-642
+https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/statistical-physics-methods-for-biology-PHYS-822
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/summer-school-on-rnla-MATH-805
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/sustainability-in-my-research-ENG-650
+https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/sustainable-lab-practices-for-engineering-MICRO-636
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/synergism-between-art-of-total-synthesis-and-high-level-strategic-design-mom-CH-622
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/technical-drawing-for-experimentalists-PHYS-650
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/cours-blocs/coursebook/technology-and-public-policy-technology-and-innovation-policies-for-grand-and-global-challenges-MGT-641
@@ -1001,6 +1022,7 @@ https://edu.epfl.ch/studyplan/fr/ecole_doctorale/genie-civil-et-environnement/co
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/genie-civil-et-environnement/coursebook/eess-cess-seminar-course-option-2-spring-ENV-630-D
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/genie-civil-et-environnement/coursebook/engineering-of-existing-structures-CIVIL-511
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/genie-civil-et-environnement/coursebook/fate-and-behaviour-of-environmental-contaminants-ENV-507
+https://edu.epfl.ch/studyplan/fr/ecole_doctorale/genie-civil-et-environnement/coursebook/fracture-mechanics-and-fatigue-of-structures-CIVIL-612
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/genie-civil-et-environnement/coursebook/frontiers-of-deep-learning-for-engineers-CIVIL-611
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/genie-civil-et-environnement/coursebook/hands-on-bioinformatics-for-microbial-meta-omics-ENV-621
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/genie-civil-et-environnement/coursebook/image-analysis-and-pattern-recognition-EE-451
@@ -1061,7 +1083,6 @@ https://edu.epfl.ch/studyplan/fr/ecole_doctorale/genie-electrique/coursebook/mac
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/genie-electrique/coursebook/machine-learning-for-engineers-EE-613
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/genie-electrique/coursebook/markov-chains-and-algorithmic-applications-COM-516
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/genie-electrique/coursebook/mathematics-of-data-from-theory-to-computation-EE-556
-https://edu.epfl.ch/studyplan/fr/ecole_doctorale/genie-electrique/coursebook/nanoscale-mosfets-and-beyond-cmos-devices-MICRO-611
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/genie-electrique/coursebook/network-neuroscience-methods-applications-EE-629
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/genie-electrique/coursebook/networks-out-of-control-COM-512
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/genie-electrique/coursebook/online-learning-in-games-EE-735
@@ -1164,12 +1185,17 @@ https://edu.epfl.ch/studyplan/fr/ecole_doctorale/manufacturing/coursebook/scanni
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/manufacturing/coursebook/scanning-electron-microscopy-techniques-b-MSE-636-B
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/manufacturing/coursebook/selected-topics-in-advanced-manufacturing-MICRO-631
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/manufacturing/coursebook/soft-microsystems-processing-and-devices-MICRO-618
+https://edu.epfl.ch/studyplan/fr/ecole_doctorale/mathematiques/coursebook/an-introduction-to-large-deviations-with-applications-in-statistical-physics-MATH-709
+https://edu.epfl.ch/studyplan/fr/ecole_doctorale/mathematiques/coursebook/applied-l-adic-cohomology-MATH-643
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/mathematiques/coursebook/cohomology-theories-equivariance-and-loop-spaces-MATH-749
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/mathematiques/coursebook/from-interacting-particle-systems-to-spdes-MATH-677
+https://edu.epfl.ch/studyplan/fr/ecole_doctorale/mathematiques/coursebook/geometric-and-topological-combinatorics-MATH-708
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/mathematiques/coursebook/information-theory-optimal-transport-MATH-676
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/mathematiques/coursebook/k-stability-MATH-750
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/mathematiques/coursebook/lattice-gauge-theories-MATH-671
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/mathematiques/coursebook/math-outreach-MATH-673
+https://edu.epfl.ch/studyplan/fr/ecole_doctorale/mathematiques/coursebook/perfectoid-and-prismatic-methods-MATH-706
+https://edu.epfl.ch/studyplan/fr/ecole_doctorale/mathematiques/coursebook/perspectives-on-randomness-in-statistic-MATH-705
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/mathematiques/coursebook/reading-group-in-applied-topology-ii-MATH-681
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/mathematiques/coursebook/reasoning-in-artificial-intelligence-MATH-700
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/mathematiques/coursebook/reliable-ml-from-llms-to-cyber-physical-systems-MATH-806
@@ -1185,7 +1211,6 @@ https://edu.epfl.ch/studyplan/fr/ecole_doctorale/mecanique/coursebook/computatio
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/mecanique/coursebook/continuum-mechanics-and-applications-CIVIL-425
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/mecanique/coursebook/design-of-experiments-a-fall-semester-ENG-606-A
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/mecanique/coursebook/designing-testing-machines-for-geomechanics-ME-700
-https://edu.epfl.ch/studyplan/fr/ecole_doctorale/mecanique/coursebook/energy-geostructures-CIVIL-444
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/mecanique/coursebook/engineering-of-musculoskeletal-system-and-rehabilitation-BIO-687
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/mecanique/coursebook/geomechanics-CIVIL-402
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/mecanique/coursebook/hydraulic-turbomachines-ME-453
@@ -1204,6 +1229,7 @@ https://edu.epfl.ch/studyplan/fr/ecole_doctorale/microsystemes-et-microelectroni
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/microsystemes-et-microelectronique/coursebook/advanced-micro-nano-manufacturing-MICRO-632
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/microsystemes-et-microelectronique/coursebook/advanced-topics-in-electromagnetic-compatibility-EE-708
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/microsystemes-et-microelectronique/coursebook/advanced-topics-in-micro-and-nanomanufacturing-top-down-meets-bottom-up-MICRO-724
+https://edu.epfl.ch/studyplan/fr/ecole_doctorale/microsystemes-et-microelectronique/coursebook/beyond-cmos-devices-and-advanced-computing-architectures-MICRO-727
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/microsystemes-et-microelectronique/coursebook/design-and-optimization-of-internet-of-things-systems-EE-733
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/microsystemes-et-microelectronique/coursebook/electrochemical-nano-bio-sensing-and-bio-cmos-interfaces-MICRO-614
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/microsystemes-et-microelectronique/coursebook/energy-autonomous-wireless-smart-systems-MICRO-617
@@ -1212,7 +1238,6 @@ https://edu.epfl.ch/studyplan/fr/ecole_doctorale/microsystemes-et-microelectroni
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/microsystemes-et-microelectronique/coursebook/microfluidics-for-lab-on-a-chip-MICRO-706
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/microsystemes-et-microelectronique/coursebook/modelling-micro-nano-field-effect-electron-devices-MICRO-623
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/microsystemes-et-microelectronique/coursebook/mooc-micro-and-nanofabrication-mems-MICRO-621-A
-https://edu.epfl.ch/studyplan/fr/ecole_doctorale/microsystemes-et-microelectronique/coursebook/nanoscale-mosfets-and-beyond-cmos-devices-MICRO-611
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/microsystemes-et-microelectronique/coursebook/nonlinear-optics-in-waveguides-PHYS-648
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/microsystemes-et-microelectronique/coursebook/optical-mems-and-micro-optics-MICRO-605
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/microsystemes-et-microelectronique/coursebook/research-seminars-in-electrical-and-micro-engineering-fall-EE-625-A
@@ -1220,6 +1245,7 @@ https://edu.epfl.ch/studyplan/fr/ecole_doctorale/microsystemes-et-microelectroni
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/microsystemes-et-microelectronique/coursebook/scaling-in-mems-MICRO-606
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/microsystemes-et-microelectronique/coursebook/single-photon-detectors-MICRO-635
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/microsystemes-et-microelectronique/coursebook/soft-microsystems-processing-and-devices-MICRO-618
+https://edu.epfl.ch/studyplan/fr/ecole_doctorale/microsystemes-et-microelectronique/coursebook/sustainable-lab-practices-for-engineering-MICRO-636
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/microsystemes-et-microelectronique/coursebook/thin-film-and-small-scale-mechanics-MSE-669
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/microsystemes-et-microelectronique/coursebook/wearables-and-implantables-for-personalized-and-preventive-healthcare-MICRO-624
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/neurosciences/coursebook/advanced-biomedical-imaging-methods-and-instrumentation-PHYS-719
@@ -1228,11 +1254,13 @@ https://edu.epfl.ch/studyplan/fr/ecole_doctorale/neurosciences/coursebook/basic-
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/neurosciences/coursebook/building-brain-resilience-synapsy-symposium-BIO-633
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/neurosciences/coursebook/computational-neurosciences-neuronal-dynamics-NX-465
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/neurosciences/coursebook/dynamics-in-brain-inspired-neural-networks-BIOENG-612
+https://edu.epfl.ch/studyplan/fr/ecole_doctorale/neurosciences/coursebook/global-stress-resilience-meeting-BIO-635
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/neurosciences/coursebook/lecture-series-on-scientific-machine-learning-PHYS-754
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/neurosciences/coursebook/neural-signals-and-signal-processing-NX-421
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/neurosciences/coursebook/neuroscience-behavior-and-cognition-BIO-483
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/neurosciences/coursebook/neuroscience-cellular-and-circuit-mechanisms-BIO-482
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/neurosciences/coursebook/neuroscience-from-molecular-mechanisms-to-disease-BIO-480
+https://edu.epfl.ch/studyplan/fr/ecole_doctorale/neurosciences/coursebook/neuroscience-neurotechnology-and-neuro-ai-BIO-644
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/neurosciences/coursebook/optimization-and-simulation-MATH-600
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/neurosciences/coursebook/responsible-conduct-in-biomedical-research-fall-BIO-664-A
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/neurosciences/coursebook/responsible-conduct-in-biomedical-research-spring-BIO-664-B
@@ -1293,6 +1321,7 @@ https://edu.epfl.ch/studyplan/fr/ecole_doctorale/physique/coursebook/quantum-fie
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/physique/coursebook/quantum-optics-and-quantum-information-PHYS-454
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/physique/coursebook/spintronics-basics-and-applications-PHYS-510
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/physique/coursebook/statistical-physics-for-optimization-learning-PHYS-642
+https://edu.epfl.ch/studyplan/fr/ecole_doctorale/physique/coursebook/statistical-physics-methods-for-biology-PHYS-822
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/physique/coursebook/statistical-physics-of-biomacromolecules-PHYS-441
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/physique/coursebook/technical-drawing-for-experimentalists-PHYS-650
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/physique/coursebook/the-standard-model-PHYS-505
@@ -1311,6 +1340,7 @@ https://edu.epfl.ch/studyplan/fr/ecole_doctorale/robotique-controle-et-systemes-
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/robotique-controle-et-systemes-intelligents/coursebook/dynamic-programming-and-optimal-control-ENG-651
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/robotique-controle-et-systemes-intelligents/coursebook/dynamical-system-theory-for-engineers-COM-502
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/robotique-controle-et-systemes-intelligents/coursebook/engineering-of-musculoskeletal-system-and-rehabilitation-BIO-687
+https://edu.epfl.ch/studyplan/fr/ecole_doctorale/robotique-controle-et-systemes-intelligents/coursebook/evolutionary-computation-methods-and-algorithms-ENG-705
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/robotique-controle-et-systemes-intelligents/coursebook/frontiers-of-deep-learning-for-engineers-CIVIL-611
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/robotique-controle-et-systemes-intelligents/coursebook/image-analysis-and-pattern-recognition-EE-451
 https://edu.epfl.ch/studyplan/fr/ecole_doctorale/robotique-controle-et-systemes-intelligents/coursebook/image-processing-i-MICRO-511
@@ -1410,7 +1440,6 @@ https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/comfort-and-arch
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/constructing-the-view-in-motion-AR-419
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/constructing-the-view-still-life-AR-413
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/contrats-de-construction-et-responsabilite-ENG-300
-https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/digital-design-and-making-a-critical-introduction-AR-503
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/drawing-structures-docta-manus-AR-408
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/droit-public-pour-architectes-AR-200
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/ecological-contributions-to-cities-in-transformation-URB-405
@@ -1423,6 +1452,7 @@ https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/fundamentals-in-
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/habitat-et-developpement-urbain-AR-465
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/histoire-environnementale-et-architecture-AR-426
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/history-of-park-and-garden-design-AR-361
+https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/interactive-conceptual-design-of-structural-forms-AR-483
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/introduction-a-l-archeologie-de-la-construction-AR-531
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/introduction-au-bim-building-information-modeling-AR-484
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/le-projet-du-confort-dans-l-architecture-du-xxe-s-AR-428
@@ -1439,6 +1469,7 @@ https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/superstudio-a-AR
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/sustainable-japanese-architecture-and-landscape-AR-506
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/systemes-d-information-geographique-sig-ENV-342
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/territoires-et-architecture-du-logement-AR-536
+https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/the-origins-of-modern-domestic-space-AR-518
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/theorie-et-critique-du-projet-ma1-braghieri-AR-401-Z
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/theorie-et-critique-du-projet-ma1-cierto-AR-401-BD
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/theorie-et-critique-du-projet-ma1-delhay-AR-401-AD
@@ -1450,6 +1481,8 @@ https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/theorie-et-criti
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/theorie-et-critique-du-projet-ma1-loeliger-et-strub-AR-401-BG
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/theorie-et-critique-du-projet-ma1-maciver-ek-et-chevroulet-AR-401-BJ
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/theorie-et-critique-du-projet-ma1-malterre-barthes-AR-401-AH
+https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/theorie-et-critique-du-projet-ma1-parabase-AR-401-BI
+https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/theorie-et-critique-du-projet-ma1-weyell-zipse-AR-401-BH
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/theorie-et-critique-du-projet-ma2-cierto-AR-402-BD
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/theorie-et-critique-du-projet-ma2-delhay-AR-402-AD
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/theorie-et-critique-du-projet-ma2-devaux-AR-402-AR
@@ -1458,6 +1491,7 @@ https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/theorie-et-criti
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/theorie-et-critique-du-projet-ma2-huang-AR-402-K
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/theorie-et-critique-du-projet-ma2-lapierre-AR-402-N
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/theorie-et-critique-du-projet-ma2-malterre-barthes-AR-402-AH
+https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/theorie-et-critique-du-projet-ma2-weyell-zipse-AR-402-BH
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/ue-a-patterns-for-bio-based-material-envelopes-AR-533
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/ue-c-habitat-et-societe-AR-515
 https://edu.epfl.ch/studyplan/fr/master/architecture/coursebook/ue-d-urbanisme-et-territoire-AR-466
@@ -1599,7 +1633,7 @@ https://edu.epfl.ch/studyplan/fr/master/genie-chimique-et-biotechnologie/courseb
 https://edu.epfl.ch/studyplan/fr/master/genie-chimique-et-biotechnologie/coursebook/entrepreneurship-in-food-nutrition-science-BIO-498
 https://edu.epfl.ch/studyplan/fr/master/genie-chimique-et-biotechnologie/coursebook/food-biotechnology-ENG-436
 https://edu.epfl.ch/studyplan/fr/master/genie-chimique-et-biotechnologie/coursebook/heterogeneous-reaction-engineering-CHE-403
-https://edu.epfl.ch/studyplan/fr/master/genie-chimique-et-biotechnologie/coursebook/modelling-and-optimization-of-energy-systems-ME-454
+https://edu.epfl.ch/studyplan/fr/master/genie-chimique-et-biotechnologie/coursebook/industrial-process-and-energy-systems-engineering-ME-452
 https://edu.epfl.ch/studyplan/fr/master/genie-chimique-et-biotechnologie/coursebook/modern-methods-in-polymer-chemistry-and-sustainability-CHE-431
 https://edu.epfl.ch/studyplan/fr/master/genie-chimique-et-biotechnologie/coursebook/nanobiotechnology-CH-413
 https://edu.epfl.ch/studyplan/fr/master/genie-chimique-et-biotechnologie/coursebook/nanomaterials-for-chemical-engineering-application-CHE-430
@@ -1635,7 +1669,7 @@ https://edu.epfl.ch/studyplan/fr/master/genie-civil/coursebook/deep-learning-for
 https://edu.epfl.ch/studyplan/fr/master/genie-civil/coursebook/design-and-assessment-of-concrete-bridges-CIVIL-478
 https://edu.epfl.ch/studyplan/fr/master/genie-civil/coursebook/design-and-innovation-CIVIL-464
 https://edu.epfl.ch/studyplan/fr/master/genie-civil/coursebook/design-of-precast-concrete-structures-CIVIL-414
-https://edu.epfl.ch/studyplan/fr/master/genie-civil/coursebook/design-of-steel-concrete-composite-bridge-CIVIL-480
+https://edu.epfl.ch/studyplan/fr/master/genie-civil/coursebook/design-of-steel-concrete-composite-bridges-CIVIL-480
 https://edu.epfl.ch/studyplan/fr/master/genie-civil/coursebook/drawing-structures-docta-manus-AR-408
 https://edu.epfl.ch/studyplan/fr/master/genie-civil/coursebook/droit-public-pour-les-ingenieur-e-s-civil-e-s-CIVIL-400
 https://edu.epfl.ch/studyplan/fr/master/genie-civil/coursebook/dynamics-of-structures-CIVIL-468
@@ -1654,6 +1688,7 @@ https://edu.epfl.ch/studyplan/fr/master/genie-civil/coursebook/geomechanics-CIVI
 https://edu.epfl.ch/studyplan/fr/master/genie-civil/coursebook/hydrologie-urbaine-ENV-417
 https://edu.epfl.ch/studyplan/fr/master/genie-civil/coursebook/hydropower-schemes-and-pumped-storage-CIVIL-469
 https://edu.epfl.ch/studyplan/fr/master/genie-civil/coursebook/indoor-air-quality-and-ventilation-CIVIL-460
+https://edu.epfl.ch/studyplan/fr/master/genie-civil/coursebook/industrial-process-and-energy-systems-engineering-ME-452
 https://edu.epfl.ch/studyplan/fr/master/genie-civil/coursebook/ingenierie-de-la-mobilite-CIVIL-451
 https://edu.epfl.ch/studyplan/fr/master/genie-civil/coursebook/innovation-for-construction-and-the-environment-CIVIL-424
 https://edu.epfl.ch/studyplan/fr/master/genie-civil/coursebook/integrated-decision-making-for-buildings-CIVIL-486
@@ -1665,7 +1700,6 @@ https://edu.epfl.ch/studyplan/fr/master/genie-civil/coursebook/machine-learning-
 https://edu.epfl.ch/studyplan/fr/master/genie-civil/coursebook/management-de-projet-et-analyse-du-risque-MGT-427
 https://edu.epfl.ch/studyplan/fr/master/genie-civil/coursebook/materials-and-structures-CIVIL-532
 https://edu.epfl.ch/studyplan/fr/master/genie-civil/coursebook/mathematical-modelling-of-behavior-MATH-463
-https://edu.epfl.ch/studyplan/fr/master/genie-civil/coursebook/modelling-and-optimization-of-energy-systems-ME-454
 https://edu.epfl.ch/studyplan/fr/master/genie-civil/coursebook/multiscale-modelling-in-mechanics-CIVIL-408
 https://edu.epfl.ch/studyplan/fr/master/genie-civil/coursebook/nonlinear-analysis-of-structures-CIVIL-449
 https://edu.epfl.ch/studyplan/fr/master/genie-civil/coursebook/ondes-de-crue-et-de-rupture-de-barrage-CIVIL-515
@@ -1697,6 +1731,7 @@ https://edu.epfl.ch/studyplan/fr/master/genie-civil/coursebook/water-resources-e
 https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/adaptation-and-learning-EE-566
 https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/advanced-analog-integrated-circuit-design-EE-523
 https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/advanced-computer-architecture-CS-470
+https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/advanced-lab-in-electrical-energy-systems-EE-588
 https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/advanced-multiprocessor-architecture-CS-471
 https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/advanced-networks-COM-407
 https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/analog-circuits-for-biochip-EE-518
@@ -1741,6 +1776,7 @@ https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/courseb
 https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/introduction-to-biomedical-imaging-PHYS-438
 https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/introduction-to-quantum-science-and-technology-QUANT-400
 https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/introduction-to-the-design-of-space-mechanisms-EE-580
+https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/iontronics-MICRO-554
 https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/lab-in-acoustics-EE-490-A
 https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/lab-in-advanced-vlsi-design-EE-490-B
 https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/lab-in-nanoelectronics-EE-490-I
@@ -1770,6 +1806,7 @@ https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/courseb
 https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/physics-of-magnetic-resonance-imaging-PHYS-478
 https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/physics-of-photonic-semiconductor-devices-PHYS-434
 https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/power-system-restructuring-and-deregulation-EE-570
+https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/power-systems-dynamics-EE-470
 https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/project-in-ai-and-machine-learning-EE-492-K
 https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/project-in-edge-computing-and-iot-EE-492-J
 https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/project-in-electrical-engineering-EE-491
@@ -1782,6 +1819,7 @@ https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/courseb
 https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/reinforcement-learning-EE-568
 https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/research-project-in-electrical-engineering-EE-573
 https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/selected-topics-in-advanced-optics-MICRO-420
+https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/semiconductor-devices-i-EE-557
 https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/semiconductor-devices-ii-EE-567
 https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/semiconductor-physics-and-light-matter-interaction-PHYS-433
 https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/coursebook/seminar-in-physiology-and-instrumentation-MICRO-568
@@ -1802,7 +1840,6 @@ https://edu.epfl.ch/studyplan/fr/master/genie-electrique-et-electronique/courseb
 https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/advanced-additive-manufacturing-technologies-MICRO-413
 https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/advanced-composites-in-engineering-structures-CIVIL-443
 https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/advanced-control-systems-ME-524
-https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/advanced-energetics-ME-451
 https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/advanced-heat-transfer-ME-465
 https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/aerodynamics-ME-445
 https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/aeroelasticite-et-interaction-fluide-structure-ME-435
@@ -1833,11 +1870,13 @@ https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/energy-and-co
 https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/energy-geostructures-CIVIL-444
 https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/engines-and-fuel-cells-ME-551
 https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/environmental-transport-phenomena-ENG-420
+https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/fracture-mechanics-ME-432
 https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/game-theory-for-multiagent-decision-making-ME-429
 https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/heat-pump-systems-ME-459
 https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/hydraulic-turbomachines-ME-453
 https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/hydroacoustic-for-hydropower-plants-ME-443
 https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/hydrodynamics-ME-444
+https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/industrial-process-and-energy-systems-engineering-ME-452
 https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/innovation-entrepreneurship-in-engineering-MGT-555
 https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/innovation-in-and-from-space-ME-562
 https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/instability-ME-466
@@ -1857,7 +1896,6 @@ https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/mechanobiolog
 https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/micro-nano-robotics-ME-436
 https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/micro-nanomechanical-devices-ME-426
 https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/model-predictive-control-ME-425
-https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/modelling-and-optimization-of-energy-systems-ME-454
 https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/multiscale-modelling-in-mechanics-CIVIL-408
 https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/multivariable-control-ME-422
 https://edu.epfl.ch/studyplan/fr/master/genie-mecanique/coursebook/nano-scale-heat-transfer-ME-469
@@ -1892,7 +1930,6 @@ https://edu.epfl.ch/studyplan/fr/master/genie-nucleaire/coursebook/hydraulic-tur
 https://edu.epfl.ch/studyplan/fr/master/genie-nucleaire/coursebook/image-processing-i-MICRO-511
 https://edu.epfl.ch/studyplan/fr/master/genie-nucleaire/coursebook/introduction-to-medical-radiation-physics-PHYS-455
 https://edu.epfl.ch/studyplan/fr/master/genie-nucleaire/coursebook/introduction-to-particle-accelerators-PHYS-448
-https://edu.epfl.ch/studyplan/fr/master/genie-nucleaire/coursebook/modelling-and-optimization-of-energy-systems-ME-454
 https://edu.epfl.ch/studyplan/fr/master/genie-nucleaire/coursebook/neutron-and-x-ray-scattering-for-quantum-materials-PHYS-640
 https://edu.epfl.ch/studyplan/fr/master/genie-nucleaire/coursebook/nuclear-fusion-and-plasma-physics-PHYS-445
 https://edu.epfl.ch/studyplan/fr/master/genie-nucleaire/coursebook/numerics-for-fluids-structures-electromagnetics-MATH-468
@@ -1946,7 +1983,6 @@ https://edu.epfl.ch/studyplan/fr/master/humanites-digitales/coursebook/semester-
 https://edu.epfl.ch/studyplan/fr/master/humanites-digitales/coursebook/semester-project-minor-dh-media-society-DH-407
 https://edu.epfl.ch/studyplan/fr/master/humanites-digitales/coursebook/strategic-marketing-technology-commercialization-MGT-401
 https://edu.epfl.ch/studyplan/fr/master/humanites-digitales/coursebook/systems-for-data-management-and-data-science-CS-460
-https://edu.epfl.ch/studyplan/fr/master/humanites-digitales/coursebook/technology-innovation-strategy-MGT-414
 https://edu.epfl.ch/studyplan/fr/master/humanites-digitales/coursebook/technology-sustainability-and-public-policy-MGT-450
 https://edu.epfl.ch/studyplan/fr/master/humanites-digitales/coursebook/urban-digital-twins-URB-410
 https://edu.epfl.ch/studyplan/fr/master/humanites-digitales/coursebook/visual-intelligence-CS-503
@@ -2283,6 +2319,7 @@ https://edu.epfl.ch/studyplan/fr/master/ingenierie-mathematique/coursebook/intru
 https://edu.epfl.ch/studyplan/fr/master/ingenierie-mathematique/coursebook/kinetic-and-non-equilibrium-conservation-laws-MATH-532
 https://edu.epfl.ch/studyplan/fr/master/ingenierie-mathematique/coursebook/large-deviations-MATH-533
 https://edu.epfl.ch/studyplan/fr/master/ingenierie-mathematique/coursebook/lattice-models-MATH-434
+https://edu.epfl.ch/studyplan/fr/master/ingenierie-mathematique/coursebook/linear-algebraic-groups-MATH-479
 https://edu.epfl.ch/studyplan/fr/master/ingenierie-mathematique/coursebook/martingales-in-financial-mathematics-MATH-470
 https://edu.epfl.ch/studyplan/fr/master/ingenierie-mathematique/coursebook/mathematical-aspects-of-materials-modelling-MATH-500
 https://edu.epfl.ch/studyplan/fr/master/ingenierie-mathematique/coursebook/mathematical-modelling-of-behavior-MATH-463
@@ -2307,7 +2344,7 @@ https://edu.epfl.ch/studyplan/fr/master/ingenierie-mathematique/coursebook/regre
 https://edu.epfl.ch/studyplan/fr/master/ingenierie-mathematique/coursebook/representation-theory-iii-infinite-dim-algebras-MATH-536
 https://edu.epfl.ch/studyplan/fr/master/ingenierie-mathematique/coursebook/representation-theory-iii-quantum-groups-MATH-534
 https://edu.epfl.ch/studyplan/fr/master/ingenierie-mathematique/coursebook/riemann-surfaces-MATH-410
-https://edu.epfl.ch/studyplan/fr/master/ingenierie-mathematique/coursebook/scientific-machine-learning-MATH-318
+https://edu.epfl.ch/studyplan/fr/master/ingenierie-mathematique/coursebook/scientific-machine-learning-MATH-507
 https://edu.epfl.ch/studyplan/fr/master/ingenierie-mathematique/coursebook/set-theory-MATH-318
 https://edu.epfl.ch/studyplan/fr/master/ingenierie-mathematique/coursebook/spectral-theory-MATH-561
 https://edu.epfl.ch/studyplan/fr/master/ingenierie-mathematique/coursebook/stage-d-ingenierie-credite-avec-le-pdm-master-en-ingenierie-mathematique-MATH-597
@@ -2417,6 +2454,7 @@ https://edu.epfl.ch/studyplan/fr/master/management-durable-et-technologie/course
 https://edu.epfl.ch/studyplan/fr/master/management-durable-et-technologie/coursebook/nature-finance-MGT-541
 https://edu.epfl.ch/studyplan/fr/master/management-durable-et-technologie/coursebook/open-innovation-lab-MGT-559
 https://edu.epfl.ch/studyplan/fr/master/management-durable-et-technologie/coursebook/product-decarbonization-and-life-cycle-analysis-ME-517
+https://edu.epfl.ch/studyplan/fr/master/management-durable-et-technologie/coursebook/projet-de-master-en-management-durable-et-technologie-MGT-589
 https://edu.epfl.ch/studyplan/fr/master/management-durable-et-technologie/coursebook/science-of-climate-change-ENV-410
 https://edu.epfl.ch/studyplan/fr/master/management-durable-et-technologie/coursebook/social-entrepreneurship-MGT-506
 https://edu.epfl.ch/studyplan/fr/master/management-durable-et-technologie/coursebook/social-innovation-lab-HEC-502
@@ -2449,6 +2487,7 @@ https://edu.epfl.ch/studyplan/fr/master/management-technologie-et-entrepreneuria
 https://edu.epfl.ch/studyplan/fr/master/management-technologie-et-entrepreneuriat/coursebook/energy-supply-economics-and-transition-ENG-410
 https://edu.epfl.ch/studyplan/fr/master/management-technologie-et-entrepreneuriat/coursebook/entrepreneurial-leadership-project-spring-MGT-554
 https://edu.epfl.ch/studyplan/fr/master/management-technologie-et-entrepreneuriat/coursebook/entrepreneurship-new-venture-strategy-MGT-413
+https://edu.epfl.ch/studyplan/fr/master/management-technologie-et-entrepreneuriat/coursebook/financial-applications-of-blockchains-and-distributed-ledgers-FIN-413
 https://edu.epfl.ch/studyplan/fr/master/management-technologie-et-entrepreneuriat/coursebook/foundations-of-digital-humanities-DH-405
 https://edu.epfl.ch/studyplan/fr/master/management-technologie-et-entrepreneuriat/coursebook/information-strategy-economics-MGT-431
 https://edu.epfl.ch/studyplan/fr/master/management-technologie-et-entrepreneuriat/coursebook/innovation-entrepreneurship-in-engineering-MGT-555
@@ -2526,6 +2565,7 @@ https://edu.epfl.ch/studyplan/fr/master/mathematiques-master/coursebook/intrusiv
 https://edu.epfl.ch/studyplan/fr/master/mathematiques-master/coursebook/kinetic-and-non-equilibrium-conservation-laws-MATH-532
 https://edu.epfl.ch/studyplan/fr/master/mathematiques-master/coursebook/large-deviations-MATH-533
 https://edu.epfl.ch/studyplan/fr/master/mathematiques-master/coursebook/lattice-models-MATH-434
+https://edu.epfl.ch/studyplan/fr/master/mathematiques-master/coursebook/linear-algebraic-groups-MATH-479
 https://edu.epfl.ch/studyplan/fr/master/mathematiques-master/coursebook/martingales-in-financial-mathematics-MATH-470
 https://edu.epfl.ch/studyplan/fr/master/mathematiques-master/coursebook/mathematical-aspects-of-materials-modelling-MATH-500
 https://edu.epfl.ch/studyplan/fr/master/mathematiques-master/coursebook/mathematical-modelling-of-behavior-MATH-463
@@ -2550,6 +2590,7 @@ https://edu.epfl.ch/studyplan/fr/master/mathematiques-master/coursebook/regressi
 https://edu.epfl.ch/studyplan/fr/master/mathematiques-master/coursebook/representation-theory-iii-infinite-dim-algebras-MATH-536
 https://edu.epfl.ch/studyplan/fr/master/mathematiques-master/coursebook/representation-theory-iii-quantum-groups-MATH-534
 https://edu.epfl.ch/studyplan/fr/master/mathematiques-master/coursebook/riemann-surfaces-MATH-410
+https://edu.epfl.ch/studyplan/fr/master/mathematiques-master/coursebook/scientific-machine-learning-MATH-507
 https://edu.epfl.ch/studyplan/fr/master/mathematiques-master/coursebook/set-theory-MATH-318
 https://edu.epfl.ch/studyplan/fr/master/mathematiques-master/coursebook/spectral-theory-MATH-561
 https://edu.epfl.ch/studyplan/fr/master/mathematiques-master/coursebook/statistical-analysis-of-network-data-MATH-448
@@ -2581,6 +2622,7 @@ https://edu.epfl.ch/studyplan/fr/master/micro-and-nanotechnologies-for-integrate
 https://edu.epfl.ch/studyplan/fr/master/micro-and-nanotechnologies-for-integrated-systems/coursebook/projet-de-master-mnis-pour-etudiants-de-grenoble-EE-599-B
 https://edu.epfl.ch/studyplan/fr/master/micro-and-nanotechnologies-for-integrated-systems/coursebook/projet-de-master-mnis-pour-etudiants-de-turin-EE-599-C
 https://edu.epfl.ch/studyplan/fr/master/micro-and-nanotechnologies-for-integrated-systems/coursebook/radio-frequency-circuits-design-techniques-EE-426
+https://edu.epfl.ch/studyplan/fr/master/micro-and-nanotechnologies-for-integrated-systems/coursebook/semiconductor-devices-i-EE-557
 https://edu.epfl.ch/studyplan/fr/master/micro-and-nanotechnologies-for-integrated-systems/coursebook/seminar-in-physiology-and-instrumentation-MICRO-568
 https://edu.epfl.ch/studyplan/fr/master/micro-and-nanotechnologies-for-integrated-systems/coursebook/stage-d-ingenierie-credite-avec-le-pdm-master-en-genie-electrique-et-electronique-EE-597-A
 https://edu.epfl.ch/studyplan/fr/master/micro-and-nanotechnologies-for-integrated-systems/coursebook/test-of-vlsi-systems-EE-530
@@ -2623,6 +2665,7 @@ https://edu.epfl.ch/studyplan/fr/master/microtechnique/coursebook/image-processi
 https://edu.epfl.ch/studyplan/fr/master/microtechnique/coursebook/intercultural-presentation-skills-MGT-469
 https://edu.epfl.ch/studyplan/fr/master/microtechnique/coursebook/introduction-to-additive-manufacturing-ME-413
 https://edu.epfl.ch/studyplan/fr/master/microtechnique/coursebook/introduction-to-bioengineering-EE-526
+https://edu.epfl.ch/studyplan/fr/master/microtechnique/coursebook/iontronics-MICRO-554
 https://edu.epfl.ch/studyplan/fr/master/microtechnique/coursebook/lab-on-app-development-for-tablets-and-smartphones-EE-490-G
 https://edu.epfl.ch/studyplan/fr/master/microtechnique/coursebook/laboratory-introduction-to-biochemistry-MICRO-408
 https://edu.epfl.ch/studyplan/fr/master/microtechnique/coursebook/laser-fundamentals-and-applications-for-engineers-MICRO-426
@@ -2633,6 +2676,7 @@ https://edu.epfl.ch/studyplan/fr/master/microtechnique/coursebook/machine-learni
 https://edu.epfl.ch/studyplan/fr/master/microtechnique/coursebook/machine-learning-programming-MICRO-401
 https://edu.epfl.ch/studyplan/fr/master/microtechnique/coursebook/management-de-projet-et-analyse-du-risque-MGT-427
 https://edu.epfl.ch/studyplan/fr/master/microtechnique/coursebook/manufacturing-systems-and-supply-chain-dynamics-MICRO-448
+https://edu.epfl.ch/studyplan/fr/master/microtechnique/coursebook/materials-design-for-vat-photopolymerization-MICRO-407
 https://edu.epfl.ch/studyplan/fr/master/microtechnique/coursebook/materials-processing-with-intelligent-systems-MICRO-457
 https://edu.epfl.ch/studyplan/fr/master/microtechnique/coursebook/mecanismes-avances-pour-environnements-extremes-MICRO-372
 https://edu.epfl.ch/studyplan/fr/master/microtechnique/coursebook/mems-actuator-practicals-MICRO-501
@@ -2669,6 +2713,7 @@ https://edu.epfl.ch/studyplan/fr/master/microtechnique/coursebook/quantum-mechan
 https://edu.epfl.ch/studyplan/fr/master/microtechnique/coursebook/radio-frequency-circuits-design-techniques-EE-426
 https://edu.epfl.ch/studyplan/fr/master/microtechnique/coursebook/selected-topics-in-advanced-optics-MICRO-420
 https://edu.epfl.ch/studyplan/fr/master/microtechnique/coursebook/semiconductor-devices-ii-EE-567
+https://edu.epfl.ch/studyplan/fr/master/microtechnique/coursebook/seminars-in-electrical-and-micro-engineering-MICRO-555
 https://edu.epfl.ch/studyplan/fr/master/microtechnique/coursebook/sensors-in-medical-instrumentation-EE-511
 https://edu.epfl.ch/studyplan/fr/master/microtechnique/coursebook/space-mission-design-and-operations-EE-585
 https://edu.epfl.ch/studyplan/fr/master/microtechnique/coursebook/stage-d-ingenierie-credite-avec-le-pdm-master-en-microtechnique-MICRO-597
@@ -2823,6 +2868,8 @@ https://edu.epfl.ch/studyplan/fr/master/programme-sciences-humaines-et-sociales/
 https://edu.epfl.ch/studyplan/fr/master/programme-sciences-humaines-et-sociales/coursebook/design-graphique-ii-HUM-411
 https://edu.epfl.ch/studyplan/fr/master/programme-sciences-humaines-et-sociales/coursebook/design-industriel-i-HUM-408
 https://edu.epfl.ch/studyplan/fr/master/programme-sciences-humaines-et-sociales/coursebook/design-industriel-ii-HUM-413
+https://edu.epfl.ch/studyplan/fr/master/programme-sciences-humaines-et-sociales/coursebook/digital-health-social-psychology-i-HUM-423
+https://edu.epfl.ch/studyplan/fr/master/programme-sciences-humaines-et-sociales/coursebook/digital-health-social-psychology-ii-HUM-424
 https://edu.epfl.ch/studyplan/fr/master/programme-sciences-humaines-et-sociales/coursebook/droit-et-technique-i-HUM-410
 https://edu.epfl.ch/studyplan/fr/master/programme-sciences-humaines-et-sociales/coursebook/droit-et-technique-ii-HUM-414
 https://edu.epfl.ch/studyplan/fr/master/programme-sciences-humaines-et-sociales/coursebook/ecological-transition-theory-and-practice-i-HUM-476
@@ -2906,6 +2953,7 @@ https://edu.epfl.ch/studyplan/fr/master/robotique/coursebook/image-processing-ii
 https://edu.epfl.ch/studyplan/fr/master/robotique/coursebook/intercultural-presentation-skills-MGT-469
 https://edu.epfl.ch/studyplan/fr/master/robotique/coursebook/interdisciplinary-project-MICRO-582
 https://edu.epfl.ch/studyplan/fr/master/robotique/coursebook/introduction-to-bioengineering-EE-526
+https://edu.epfl.ch/studyplan/fr/master/robotique/coursebook/kinematics-grounded-motion-planning-for-robots-ENG-654
 https://edu.epfl.ch/studyplan/fr/master/robotique/coursebook/learning-and-adaptive-control-for-robots-MICRO-462
 https://edu.epfl.ch/studyplan/fr/master/robotique/coursebook/legged-robots-MICRO-507
 https://edu.epfl.ch/studyplan/fr/master/robotique/coursebook/machine-learning-for-predictive-maintenance-applications-CIVIL-426
@@ -2966,6 +3014,7 @@ https://edu.epfl.ch/studyplan/fr/master/science-et-genie-des-materiaux/courseboo
 https://edu.epfl.ch/studyplan/fr/master/science-et-genie-des-materiaux/coursebook/introduction-to-magnetic-materials-in-modern-technologies-MSE-432
 https://edu.epfl.ch/studyplan/fr/master/science-et-genie-des-materiaux/coursebook/light-liquids-and-interfaces-MICRO-390
 https://edu.epfl.ch/studyplan/fr/master/science-et-genie-des-materiaux/coursebook/material-science-at-large-scale-facilities-MSE-435
+https://edu.epfl.ch/studyplan/fr/master/science-et-genie-des-materiaux/coursebook/materials-design-for-vat-photopolymerization-MICRO-407
 https://edu.epfl.ch/studyplan/fr/master/science-et-genie-des-materiaux/coursebook/materials-selection-MSE-474
 https://edu.epfl.ch/studyplan/fr/master/science-et-genie-des-materiaux/coursebook/mathematical-aspects-of-materials-modelling-MATH-500
 https://edu.epfl.ch/studyplan/fr/master/science-et-genie-des-materiaux/coursebook/mathematical-methods-for-materials-science-MSE-487
@@ -3104,6 +3153,7 @@ https://edu.epfl.ch/studyplan/fr/master/science-et-ingenierie-quantiques/courseb
 https://edu.epfl.ch/studyplan/fr/master/science-et-ingenierie-quantiques/coursebook/quantum-physics-iv-PHYS-426
 https://edu.epfl.ch/studyplan/fr/master/science-et-ingenierie-quantiques/coursebook/quantum-transport-in-mesoscopic-systems-PHYS-462
 https://edu.epfl.ch/studyplan/fr/master/science-et-ingenierie-quantiques/coursebook/randomized-matrix-computations-MATH-403
+https://edu.epfl.ch/studyplan/fr/master/science-et-ingenierie-quantiques/coursebook/semiconductor-devices-i-EE-557
 https://edu.epfl.ch/studyplan/fr/master/science-et-ingenierie-quantiques/coursebook/semiconductor-devices-ii-EE-567
 https://edu.epfl.ch/studyplan/fr/master/science-et-ingenierie-quantiques/coursebook/semiconductor-physics-and-light-matter-interaction-PHYS-433
 https://edu.epfl.ch/studyplan/fr/master/science-et-ingenierie-quantiques/coursebook/solid-state-physics-iii-PHYS-419
@@ -3111,8 +3161,8 @@ https://edu.epfl.ch/studyplan/fr/master/science-et-ingenierie-quantiques/courseb
 https://edu.epfl.ch/studyplan/fr/master/science-et-ingenierie-quantiques/coursebook/statistical-mechanics-MSE-421
 https://edu.epfl.ch/studyplan/fr/master/science-et-ingenierie-quantiques/coursebook/stochastic-methods-in-classical-quantum-physics-PHYS-436
 https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/advanced-control-systems-ME-524
-https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/advanced-energetics-ME-451
 https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/advanced-heat-transfer-ME-465
+https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/advanced-lab-in-electrical-energy-systems-EE-588
 https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/air-pollution-ENV-409
 https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/applied-data-analysis-CS-401
 https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/charge-transport-in-energy-conversion-and-storage-MSE-496
@@ -3139,22 +3189,24 @@ https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/cour
 https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/hydropower-schemes-and-pumped-storage-CIVIL-469
 https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/industrial-electronics-i-EE-465
 https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/industrial-electronics-ii-EE-565
+https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/industrial-process-and-energy-systems-engineering-ME-452
 https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/life-cycle-assessment-in-energy-systems-ENV-510
 https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/liquid-gas-interfacial-heat-and-mass-transfer-ME-446
 https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/machine-learning-i-MICRO-455
 https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/material-flow-analysis-and-resource-management-ENV-501
 https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/model-predictive-control-ME-425
-https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/modelling-and-optimization-of-energy-systems-ME-454
 https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/negotiation-techniques-MGT-466
 https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/nuclear-fusion-and-plasma-physics-PHYS-445
 https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/power-system-restructuring-and-deregulation-EE-570
 https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/power-systems-analysis-EE-362
+https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/power-systems-dynamics-EE-470
 https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/principles-of-finance-MGT-482
 https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/principles-of-microeconomics-MGT-454
 https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/project-in-energy-i-ENG-412
 https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/project-in-energy-ii-ENG-413
 https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/projet-de-master-en-science-et-technologie-de-l-energie-EE-599-D
 https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/renewable-energy-for-me-ME-460
+https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/semiconductor-devices-i-EE-557
 https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/smart-grids-technologies-EE-472
 https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/solar-energy-conversion-ME-468
 https://edu.epfl.ch/studyplan/fr/master/science-et-technologie-de-l-energie/coursebook/solid-waste-engineering-ENV-500
@@ -3379,6 +3431,7 @@ https://edu.epfl.ch/studyplan/fr/master/systemes-urbains/coursebook/stage-d-inge
 https://edu.epfl.ch/studyplan/fr/master/systemes-urbains/coursebook/sustainability-assessment-of-urban-systems-ENV-461
 https://edu.epfl.ch/studyplan/fr/master/systemes-urbains/coursebook/systems-approaches-for-urban-transitions-URB-401
 https://edu.epfl.ch/studyplan/fr/master/systemes-urbains/coursebook/technology-sustainability-and-public-policy-MGT-450
+https://edu.epfl.ch/studyplan/fr/master/systemes-urbains/coursebook/ue-d-urbanisme-et-territoire-AR-466
 https://edu.epfl.ch/studyplan/fr/master/systemes-urbains/coursebook/ue-j-territoire-et-paysage-AR-471
 https://edu.epfl.ch/studyplan/fr/master/systemes-urbains/coursebook/urban-digital-twins-URB-410
 https://edu.epfl.ch/studyplan/fr/master/systemes-urbains/coursebook/urban-governance-URB-402
@@ -3444,7 +3497,7 @@ https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-biotechnologie/coursebook/proc
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-biotechnologie/coursebook/project-in-biotechnology-CHE-460
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-biotechnologie/coursebook/selected-topics-in-life-sciences-BIOENG-430
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-biotechnologie/coursebook/synthetic-biology-BIOENG-320
-https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-biotechnologie/coursebook/unit-operation-and-process-technology-CH-334
+https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-biotechnologie/coursebook/unit-operation-and-process-technology-CHE-334
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-computational-biology/coursebook/applied-data-analysis-CS-401
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-computational-biology/coursebook/biostatistics-MATH-449
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-computational-biology/coursebook/brain-like-computation-and-intelligence-NX-414
@@ -3472,7 +3525,6 @@ https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-construction-durable/courseboo
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-construction-durable/coursebook/computational-systems-thinking-for-sustainable-eng-CIVIL-534
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-construction-durable/coursebook/energy-and-comfort-in-buildings-CIVIL-407
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-construction-durable/coursebook/engineering-of-existing-structures-CIVIL-511
-https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-construction-durable/coursebook/environmental-assessment-and-reporting-MGT-504
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-construction-durable/coursebook/innovation-for-construction-and-the-environment-CIVIL-424
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-construction-durable/coursebook/integrated-decision-making-for-buildings-CIVIL-486
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-construction-durable/coursebook/introduction-au-bim-building-information-modeling-AR-484
@@ -3530,11 +3582,13 @@ https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-design-integre-architecture-et
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-design-integre-architecture-et-durabilite/coursebook/development-engineering-ENV-470
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-design-integre-architecture-et-durabilite/coursebook/energy-and-comfort-in-buildings-CIVIL-407
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-design-integre-architecture-et-durabilite/coursebook/etudes-d-impact-sur-l-environnement-ENG-474
+https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-design-integre-architecture-et-durabilite/coursebook/gestion-du-projet-d-architecture-ENG-382
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-design-integre-architecture-et-durabilite/coursebook/indoor-air-quality-and-ventilation-CIVIL-460
+https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-design-integre-architecture-et-durabilite/coursebook/interactive-conceptual-design-of-structural-forms-AR-483
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-design-integre-architecture-et-durabilite/coursebook/introduction-au-bim-building-information-modeling-AR-484
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-design-integre-architecture-et-durabilite/coursebook/material-flow-analysis-and-resource-management-ENV-501
-https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-design-integre-architecture-et-durabilite/coursebook/modelling-and-optimization-of-energy-systems-ME-454
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-design-integre-architecture-et-durabilite/coursebook/optional-interdisciplinary-project-CIVIL-493
+https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-design-integre-architecture-et-durabilite/coursebook/projets-enac-pour-mineur-ideas-PENS-494
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-design-integre-architecture-et-durabilite/coursebook/restaurer-transformer-et-creer-pratiques-AR-406
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-design-integre-architecture-et-durabilite/coursebook/summer-workshop-PENS-491
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-design-integre-architecture-et-durabilite/coursebook/sustainability-assessment-of-urban-systems-ENV-461
@@ -3542,7 +3596,6 @@ https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-design-integre-architecture-et
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-design-integre-architecture-et-durabilite/coursebook/thermodynamics-of-comfort-in-buildings-CIVIL-450
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-design-integre-architecture-et-durabilite/coursebook/ue-k-architecture-et-durabilite-etudes-de-performances-AR-440
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-design-integre-architecture-et-durabilite/coursebook/ue-r-introduction-au-bim-building-information-modeling-AR-435
-https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-energie/coursebook/advanced-energetics-ME-451
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-energie/coursebook/air-pollution-ENV-409
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-energie/coursebook/dam-engineering-CIVIL-411
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-energie/coursebook/electrochemistry-for-materials-technology-MSE-441
@@ -3557,11 +3610,12 @@ https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-energie/coursebook/heterogeneo
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-energie/coursebook/hydraulic-turbomachines-ME-453
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-energie/coursebook/industrial-electronics-i-EE-465
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-energie/coursebook/industrial-electronics-ii-EE-565
+https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-energie/coursebook/industrial-process-and-energy-systems-engineering-ME-452
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-energie/coursebook/introduction-to-nuclear-engineering-ME-464
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-energie/coursebook/life-cycle-assessment-in-energy-systems-ENV-510
-https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-energie/coursebook/modelling-and-optimization-of-energy-systems-ME-454
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-energie/coursebook/plasma-i-PHYS-423
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-energie/coursebook/plasma-ii-PHYS-424
+https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-energie/coursebook/power-systems-dynamics-EE-470
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-energie/coursebook/process-development-CHE-459
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-energie/coursebook/projet-en-energie-ME-450
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-energie/coursebook/smart-grids-technologies-EE-472
@@ -3576,7 +3630,7 @@ https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-civil/coursebook/decisio
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-civil/coursebook/deep-learning-for-autonomous-vehicles-CIVIL-459
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-civil/coursebook/design-and-assessment-of-concrete-bridges-CIVIL-478
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-civil/coursebook/design-of-precast-concrete-structures-CIVIL-414
-https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-civil/coursebook/design-of-steel-concrete-composite-bridge-CIVIL-480
+https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-civil/coursebook/design-of-steel-concrete-composite-bridges-CIVIL-480
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-civil/coursebook/dynamics-of-structures-CIVIL-468
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-civil/coursebook/energy-and-comfort-in-buildings-CIVIL-407
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-civil/coursebook/energy-geostructures-CIVIL-444
@@ -3633,10 +3687,10 @@ https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-electrique-et-electroniq
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-electrique-et-electronique/coursebook/network-machine-learning-EE-452
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-electrique-et-electronique/coursebook/photonic-systems-and-technology-EE-440
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-electrique-et-electronique/coursebook/physical-models-for-micro-and-nanosystems-EE-536
+https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-electrique-et-electronique/coursebook/semiconductor-devices-i-EE-557
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-electrique-et-electronique/coursebook/test-of-vlsi-systems-EE-530
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-electrique-et-electronique/coursebook/wireless-receivers-algorithms-and-architectures-EE-442
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-mecanique/coursebook/advanced-control-systems-ME-524
-https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-mecanique/coursebook/advanced-energetics-ME-451
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-mecanique/coursebook/advanced-heat-transfer-ME-465
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-mecanique/coursebook/aerodynamics-ME-445
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-mecanique/coursebook/aeroelasticite-et-interaction-fluide-structure-ME-435
@@ -3656,6 +3710,7 @@ https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-mecanique/coursebook/hea
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-mecanique/coursebook/hydraulic-turbomachines-ME-453
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-mecanique/coursebook/hydroacoustic-for-hydropower-plants-ME-443
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-mecanique/coursebook/hydrodynamics-ME-444
+https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-mecanique/coursebook/industrial-process-and-energy-systems-engineering-ME-452
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-mecanique/coursebook/instability-ME-466
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-mecanique/coursebook/introduction-to-additive-manufacturing-ME-413
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-mecanique/coursebook/introduction-to-nuclear-engineering-ME-464
@@ -3673,12 +3728,12 @@ https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-mecanique/coursebook/mic
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-mecanique/coursebook/micro-nanomechanical-devices-ME-426
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-mecanique/coursebook/model-predictive-control-ME-425
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-mecanique/coursebook/modelisation-et-simulation-par-elements-finis-ME-373
-https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-mecanique/coursebook/modelling-and-optimization-of-energy-systems-ME-454
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-mecanique/coursebook/multivariable-control-ME-422
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-mecanique/coursebook/nano-scale-heat-transfer-ME-469
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-mecanique/coursebook/networked-control-systems-ME-427
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-mecanique/coursebook/numerical-flow-simulation-ME-474
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-mecanique/coursebook/numerical-methods-in-biomechanics-ME-484
+https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-mecanique/coursebook/product-development-and-engineering-design-ME-320
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-mecanique/coursebook/production-management-ME-419
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-mecanique/coursebook/renewable-energy-for-me-ME-460
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-genie-mecanique/coursebook/solar-energy-conversion-ME-468
@@ -4041,6 +4096,7 @@ https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-science-et-ingenierie-quantiqu
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-science-et-ingenierie-quantiques/coursebook/quantum-mechanics-for-non-physicists-PHYS-344
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-science-et-ingenierie-quantiques/coursebook/quantum-optics-and-quantum-information-PHYS-454
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-science-et-ingenierie-quantiques/coursebook/quantum-transport-in-mesoscopic-systems-PHYS-462
+https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-science-et-ingenierie-quantiques/coursebook/semiconductor-devices-i-EE-557
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-science-et-ingenierie-quantiques/coursebook/semiconductor-devices-ii-EE-567
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-science-et-ingenierie-quantiques/coursebook/semiconductor-physics-and-light-matter-interaction-PHYS-433
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-science-et-ingenierie-quantiques/coursebook/solid-state-systems-for-quantum-information-PHYS-464
@@ -4093,7 +4149,6 @@ https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-statistique/coursebook/theory-
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-statistique/coursebook/time-series-MATH-342
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-statistique/coursebook/topics-in-machine-learning-MATH-520
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-systems-engineering/coursebook/advanced-control-systems-ME-524
-https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-systems-engineering/coursebook/advanced-energetics-ME-451
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-systems-engineering/coursebook/applied-probability-stochastic-processes-MGT-484
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-systems-engineering/coursebook/causal-inference-MGT-416
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-systems-engineering/coursebook/commande-non-lineaire-ME-523
@@ -4101,11 +4156,11 @@ https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-systems-engineering/coursebook
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-systems-engineering/coursebook/dynamical-system-theory-for-engineers-COM-502
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-systems-engineering/coursebook/dynamical-systems-in-biology-BIO-341
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-systems-engineering/coursebook/genomics-and-bioinformatics-BIO-463
+https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-systems-engineering/coursebook/industrial-process-and-energy-systems-engineering-ME-452
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-systems-engineering/coursebook/information-strategy-economics-MGT-431
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-systems-engineering/coursebook/introduction-to-optimization-and-operations-research-MATH-265
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-systems-engineering/coursebook/machine-learning-i-MICRO-455
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-systems-engineering/coursebook/model-predictive-control-ME-425
-https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-systems-engineering/coursebook/modelling-and-optimization-of-energy-systems-ME-454
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-systems-engineering/coursebook/networks-out-of-control-COM-512
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-systems-engineering/coursebook/optimal-decision-making-MGT-483
 https://edu.epfl.ch/studyplan/fr/mineur/mineur-en-systems-engineering/coursebook/principles-and-applications-of-systems-biology-CHE-411
@@ -4232,6 +4287,7 @@ https://edu.epfl.ch/studyplan/fr/mineur/photonics-minor/coursebook/semiconductor
 https://edu.epfl.ch/studyplan/fr/propedeutique/architecture/coursebook/anthropologie-des-espaces-habites-AR-120
 https://edu.epfl.ch/studyplan/fr/propedeutique/architecture/coursebook/art-et-figuration-AR-104
 https://edu.epfl.ch/studyplan/fr/propedeutique/architecture/coursebook/enveloppe-et-second-uvre-AR-106
+https://edu.epfl.ch/studyplan/fr/propedeutique/architecture/coursebook/geometrie-pour-architectes-MATH-127
 https://edu.epfl.ch/studyplan/fr/propedeutique/architecture/coursebook/history-of-architecture-i-2600-bce-1420-ce-AR-123
 https://edu.epfl.ch/studyplan/fr/propedeutique/architecture/coursebook/mathematiques-MATH-189
 https://edu.epfl.ch/studyplan/fr/propedeutique/architecture/coursebook/modelisation-numerique-AR-114
@@ -4314,6 +4370,7 @@ https://edu.epfl.ch/studyplan/fr/propedeutique/genie-mecanique/coursebook/analys
 https://edu.epfl.ch/studyplan/fr/propedeutique/genie-mecanique/coursebook/construction-mecanique-i-pour-gm-ME-101
 https://edu.epfl.ch/studyplan/fr/propedeutique/genie-mecanique/coursebook/construction-mecanique-ii-pour-gm-ME-102
 https://edu.epfl.ch/studyplan/fr/propedeutique/genie-mecanique/coursebook/information-calcul-communication-CS-119-A
+https://edu.epfl.ch/studyplan/fr/propedeutique/genie-mecanique/coursebook/lois-d-echelle-pour-ingenieur-gm-ME-108
 https://edu.epfl.ch/studyplan/fr/propedeutique/genie-mecanique/coursebook/materiaux-de-la-chimie-aux-proprietes-MSE-101-A
 https://edu.epfl.ch/studyplan/fr/propedeutique/genie-mecanique/coursebook/physique-generale-mecanique-PHYS-101-D
 https://edu.epfl.ch/studyplan/fr/propedeutique/genie-mecanique/coursebook/physique-generale-mecanique-anglais-PHYS-101-EN
@@ -4322,6 +4379,7 @@ https://edu.epfl.ch/studyplan/fr/propedeutique/genie-mecanique/coursebook/physiq
 https://edu.epfl.ch/studyplan/fr/propedeutique/genie-mecanique/coursebook/physique-generale-thermodynamique-PHYS-106-D
 https://edu.epfl.ch/studyplan/fr/propedeutique/genie-mecanique/coursebook/physique-generale-thermodynamique-anglais-PHYS-106-EN
 https://edu.epfl.ch/studyplan/fr/propedeutique/genie-mecanique/coursebook/sciences-et-technologies-de-l-electricite-EE-106
+https://edu.epfl.ch/studyplan/fr/propedeutique/genie-mecanique/coursebook/solid-mechanics-i-intro-to-structural-mechanics-ME-104
 https://edu.epfl.ch/studyplan/fr/propedeutique/informatique/coursebook/advanced-information-computation-communication-i-CS-101
 https://edu.epfl.ch/studyplan/fr/propedeutique/informatique/coursebook/advanced-information-computation-communication-ii-COM-102
 https://edu.epfl.ch/studyplan/fr/propedeutique/informatique/coursebook/algebre-lineaire-MATH-111-E
