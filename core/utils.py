@@ -7,7 +7,9 @@ TOP_K_RETRIEVAL = 20  # How many candidates each retrieval pass (BM25 + semantic
 
 # Allowlist for sections (separate Bachelor and Master lists)
 BACHELOR_SECTIONS = [
-    'Architecture', 'Chemistry', 'Chemistry and Chemical Engineering', 'Chemical Engineering',
+    # 'Chemistry and Chemical Engineering' is intentionally not listed: it only has BA1-BA4
+    # courses; main_app.py redirects Chemistry / Chemical Engineering BA3-BA4 to it.
+    'Architecture', 'Chemistry', 'Chemical Engineering',
     'Civil Engineering', 'Mechanical Engineering', 'Electrical and Electronic Engineering',
     'Computer Science', 'Life Sciences Engineering', 'Mathematics',
     'Microengineering', 'Physics', 'Materials Science and Engineering',

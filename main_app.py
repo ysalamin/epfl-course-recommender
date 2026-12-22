@@ -72,7 +72,14 @@ def main():
             label_visibility="collapsed",
         )
 
-    filters = (level, SECTION_LANGUAGE_MAPPING[section], semester_filter, COURSE_TYPE_MAP[course_type_filter])
+    # Bachelor chemistry: BA1-BA4 courses are filed under the common "Chimie et génie chimique"
+    # section; only BA5-BA6 are split into "Chimie" / "Génie chimique" in the study plans.
+    section_db = SECTION_LANGUAGE_MAPPING[section]
+    if level == "Bachelor" and section in ("Chemistry", "Chemical Engineering") \
+            and semester_filter in ("BA3", "BA4"):
+        section_db = SECTION_LANGUAGE_MAPPING["Chemistry and Chemical Engineering"]
+
+    filters = (level, section_db, semester_filter, COURSE_TYPE_MAP[course_type_filter])
 
     # ── Step 4 — Job description ─────────────────────────────────────────────
     st.markdown("**4️⃣ Describe your dream job (or pick an example)**")
